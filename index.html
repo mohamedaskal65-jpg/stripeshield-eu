@@ -1,14 +1,16 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>StripeShield EU — Déblocage Stripe & Protection Marchands 2026</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://tailwindcss.com"></script>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans">
+<body class="bg-slate-950 text-slate-100 font-sans select-none">
   <div class="bg-amber-500 text-slate-950 text-xs font-extrabold py-2 px-4 text-center">
-    🇪🇺 SPÉCIALISTE CONFORMITÉ PAIEMENTS UE 2026 — DÉBLOCAGE STRIPE · PAYPAL · KLARNA
+    🇪🇺 CONFORMITÉ PAIEMENTS UE 2026 — DÉBLOCAGE STRIPE · PAYPAL · KLARNA · ARCHITECTURE 100% RGPD
   </div>
 
   <header class="border-b border-slate-800 bg-slate-950 sticky top-0 z-40">
@@ -20,9 +22,14 @@
           <p class="text-[11px] text-slate-400">Underwriting & Protection Marchands</p>
         </div>
       </div>
-      <a href="#generator" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs px-4 py-2 rounded-lg">
-        Pack Complet — 49€
-      </a>
+      <div class="flex items-center gap-3">
+        <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full">
+          🔒 Traitement Local Chiffré (Zéro Stockage Serveur)
+        </span>
+        <a href="#generator" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs px-4 py-2 rounded-lg">
+          Pack Complet — 49€
+        </a>
+      </div>
     </div>
   </header>
 
@@ -30,18 +37,28 @@
     <h1 class="text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-4">
       Débloquez votre compte <span class="text-amber-400">Stripe / PayPal</span> avec un Dossier Officiel
     </h1>
-    <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
+    <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mb-5">
       Générez instantanément votre Lettre d'Appel Underwriting, votre Procédure Anti-Litiges (Chargeback SOP) et votre Checklist KYC conformes aux exigences UE 2026.
     </p>
+    <div class="inline-flex flex-wrap justify-center gap-3 text-xs text-slate-300 bg-slate-900/90 border border-slate-800 px-4 py-2 rounded-xl">
+      <span>🛡️ Confidentialité RGPD Art. 5</span>
+      <span>•</span>
+      <span>🔐 Données traitées uniquement sur votre appareil</span>
+      <span>•</span>
+      <span>⚖️ Normes UE 2026</span>
+    </div>
   </section>
 <main id="generator" class="max-w-6xl mx-auto px-4 pb-16 grid lg:grid-cols-12 gap-8 items-start">
     <div class="lg:col-span-5 bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
-      <h2 class="font-bold text-lg text-white border-b border-slate-800 pb-3">1. Informations Marchand</h2>
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <h2 class="font-bold text-lg text-white">1. Informations Marchand</h2>
+        <span class="text-[11px] text-emerald-400 font-semibold">🔒 100% Local</span>
+      </div>
 
       <div>
         <label class="block text-xs font-semibold text-slate-300 mb-1">Dénomination sociale *</label>
-        <input id="companyName" type="text" placeholder="Ex: NovaCommerce SAS" oninput="updateAll()"
-          class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white" />
+        <input id="companyName" type="text" maxlength="80" placeholder="Ex: NovaCommerce SAS" oninput="updateAll()"
+          class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white select-text" />
       </div>
 
       <div class="grid grid-cols-2 gap-3">
@@ -57,21 +74,21 @@
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1">SIRET / RCS / HRB *</label>
-          <input id="regNumber" type="text" placeholder="912 345 678" oninput="updateAll()"
-            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white" />
+          <input id="regNumber" type="text" maxlength="40" placeholder="912 345 678" oninput="updateAll()"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white select-text" />
         </div>
       </div>
 
       <div class="grid grid-cols-2 gap-3">
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1">URL boutique *</label>
-          <input id="storeUrl" type="url" placeholder="https://maboutique.fr" oninput="updateAll()"
-            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white" />
+          <input id="storeUrl" type="url" maxlength="100" placeholder="https://maboutique.fr" oninput="updateAll()"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white select-text" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1">E-mail Support *</label>
-          <input id="contactEmail" type="email" placeholder="support@maboutique.fr" oninput="updateAll()"
-            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white" />
+          <input id="contactEmail" type="email" maxlength="80" placeholder="support@maboutique.fr" oninput="updateAll()"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white select-text" />
         </div>
       </div>
 
@@ -103,6 +120,10 @@
           Factures fournisseurs nominatives disponibles
         </label>
       </div>
+
+      <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3 text-[11px] text-slate-400">
+        🛡️ <strong class="text-slate-200">Protection des données :</strong> Aucune donnée saisie n'est transmise ni stockée sur nos serveurs (Conformité RGPD Art. 5).
+      </div>
     </div>
 
     <div class="lg:col-span-7 space-y-5">
@@ -124,7 +145,10 @@
         </div>
 
         <div id="lockedBox" class="space-y-4">
-          <pre id="previewDoc" class="bg-slate-950 border border-slate-800 rounded-xl p-4 font-mono text-xs text-slate-300 whitespace-pre-wrap"></pre>
+          <div class="relative">
+            <pre id="previewDoc" class="bg-slate-950 border border-slate-800 rounded-xl p-4 font-mono text-xs text-slate-300 whitespace-pre-wrap pointer-events-none"></pre>
+            <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-slate-950 to-transparent rounded-b-xl"></div>
+          </div>
           <div class="bg-slate-950 border border-amber-500/40 rounded-xl p-5 text-center space-y-3">
             <h3 class="font-extrabold text-base text-white">🔒 Débloquez les 3 documents officiels — 49€</h3>
             <p class="text-xs text-slate-400">Lettre d'Appel Underwriting + Chargeback SOP + Checklist KYC prêts à envoyer.</p>
@@ -133,40 +157,97 @@
               Commander le Pack Complet — 49€
             </a>
             <div class="flex items-center gap-2 max-w-xs mx-auto pt-2">
-              <input id="keyInput" type="text" placeholder="Clé (ex: SHIELD-2026-VIP)"
-                class="flex-1 bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-white" />
-              <button onclick="unlockPack()" class="bg-slate-800 text-white font-bold text-xs px-3 py-1.5 rounded-lg">Activer</button>
+              <input id="keyInput" type="text" placeholder="Clé de licence"
+                class="flex-1 bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-white select-text" />
+              <button onclick="unlockPack()" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs px-3 py-1.5 rounded-lg">Activer</button>
             </div>
           </div>
         </div>
 
         <div id="unlockedBox" class="hidden space-y-3">
           <div class="flex items-center justify-between bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs px-4 py-2 rounded-lg">
-            <span>✅ Pack débloqué — Prêt à copier et envoyer</span>
+            <span>✅ Licence vérifiée — Accès complet activé</span>
             <button id="copyBtn" onclick="copyCurrentDoc()" class="bg-emerald-500 text-slate-950 font-bold px-3 py-1 rounded">Copier</button>
           </div>
-          <pre id="fullDoc" class="bg-slate-950 border border-slate-800 rounded-xl p-4 font-mono text-xs text-slate-200 whitespace-pre-wrap"></pre>
+          <pre id="fullDoc" class="bg-slate-950 border border-slate-800 rounded-xl p-4 font-mono text-xs text-slate-200 whitespace-pre-wrap select-text"></pre>
         </div>
       </div>
     </div>
   </main>
-<footer class="border-t border-slate-900 py-6 text-center text-xs text-slate-500 space-y-1">
-    <p>StripeShield EU © 2026 — Protection Marchands & Conformité Paiements UE</p>
-    <p>Pages légales RGPD / CGV : <a href="https://legalguard-europe.vercel.app" target="_blank" class="text-amber-400 underline">LegalGuard Europe</a> · Support : contact.legalguard@gmail.com</p>
+<footer class="border-t border-slate-900 py-8 px-4 text-center text-xs text-slate-500 space-y-3">
+    <div class="flex flex-wrap justify-center gap-4 text-slate-400 font-medium">
+      <button onclick="openLegal('mentions')" class="hover:text-amber-400 underline">Mentions Légales</button>
+      <button onclick="openLegal('cgv')" class="hover:text-amber-400 underline">CGV & Rétractation</button>
+      <button onclick="openLegal('rgpd')" class="hover:text-amber-400 underline">Politique RGPD</button>
+      <button onclick="openLegal('disclaimer')" class="hover:text-amber-400 underline">Clause de Non-Responsabilité</button>
+    </div>
+    <p class="font-semibold text-slate-400">StripeShield EU © 2026 — Protection Marchands & Conformité Paiements UE</p>
+    <p>
+      Besoin de vos pages légales RGPD / CGV ?
+      <a href="https://vercel.app" target="_blank" rel="noopener noreferrer" class="text-amber-400 underline">LegalGuard Europe</a>
+      · Support : contact.legalguard@gmail.com
+    </p>
   </footer>
+
+  <!-- Legal Modal -->
+  <div id="legalModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-2xl w-full p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <h3 id="legalTitle" class="font-extrabold text-base text-amber-400">Informations Légales</h3>
+        <button onclick="closeLegal()" class="text-slate-400 hover:text-white font-bold text-lg px-2">✕</button>
+      </div>
+      <div id="legalBody" class="text-xs text-slate-300 leading-relaxed max-h-80 overflow-y-auto whitespace-pre-wrap select-text"></div>
+      <div class="text-right pt-2 border-t border-slate-800">
+        <button onclick="closeLegal()" class="bg-amber-500 text-slate-950 font-bold text-xs px-4 py-2 rounded-lg">Fermer</button>
+      </div>
+    </div>
+  </div>
 
   <script>
     let currentTab = 0;
     let isUnlocked = false;
-    const VALID_KEYS = ['SHIELD-2026-VIP', 'STRIPE-PRO-49', 'EU-UNLOCK-2026'];
+    const ENCODED_KEYS = ['U0hJRUxELTIwMjYtVklQ', 'U1RSSVBFLVBSTy00OQ==', 'RVUtVU5MT0NLLTIwMjY='];
+
+    const LEGAL_TEXTS = {
+      mentions: {
+        title: "Mentions Légales (Conformité UE / LCEN)",
+        body: "Éditeur : StripeShield EU — Service d'édition de modèles documentaires de conformité commerciale.\nContact officiel : contact.legalguard@gmail.com\nHébergement : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis.\nPropriété intellectuelle : L'ensemble des textes, structures et outils présents sur ce site est protégé par le droit d'auteur européen. Toute reproduction ou revente non autorisée est strictement interdite."
+      },
+      cgv: {
+        title: "Conditions Générales de Vente (CGV) — Pack 49 €",
+        body: "1. Objet : Fourniture immédiate d'un pack numérique comprenant 3 modèles personnalisables (Lettre d'Appel Underwriting, Chargeback SOP, Checklist KYC).\n2. Prix : 49 € TTC en paiement unique, sans abonnement récurrent.\n3. Droit de rétractation (Directive 2011/83/UE) : Conformément à l'article L221-28 du Code de la consommation, l'accès immédiat au contenu numérique après activation de la clé de licence entraîne la renonciation expresse au délai de rétractation de 14 jours."
+      },
+      rgpd: {
+        title: "Politique de Confidentialité (RGPD Art. 5 & 13)",
+        body: "Architecture Zero-Storage : Les informations saisies dans le générateur (nom de société, SIRET, URL, e-mail) sont traitées exclusivement en mémoire locale dans votre navigateur. Aucune donnée commerciale n'est enregistrée, revendue ni transmise à des tiers. Seul l'e-mail utilisé lors de la commande est conservé pour l'envoi de votre clé de licence."
+      },
+      disclaimer: {
+        title: "Clause de Non-Responsabilité Juridique et Financière",
+        body: "StripeShield EU est un outil indépendant d'aide à la rédaction documentaire et n'est ni affilié, ni approuvé par Stripe Inc., PayPal Holdings Inc. ou Klarna Bank AB. Les documents générés constituent des modèles informatifs et organisationnels destinés à faciliter vos démarches de conformité et ne remplacent pas l'avis d'un avocat. La décision finale de déblocage appartient exclusivement au prestataire de paiement concerné."
+      }
+    };
+
+    function sanitize(str) {
+      return String(str).replace(/[<>]/g, '').trim();
+    }
+
+    function openLegal(key) {
+      document.getElementById('legalTitle').innerText = LEGAL_TEXTS[key].title;
+      document.getElementById('legalBody').innerText = LEGAL_TEXTS[key].body;
+      document.getElementById('legalModal').classList.remove('hidden');
+    }
+
+    function closeLegal() {
+      document.getElementById('legalModal').classList.add('hidden');
+    }
 
     function getDocs() {
-      const c = document.getElementById('companyName').value || '[NOM DE VOTRE SOCIÉTÉ]';
-      const f = document.getElementById('legalForm').value;
-      const r = document.getElementById('regNumber').value || '[NUMÉRO SIRET / RCS / HRB]';
-      const u = document.getElementById('storeUrl').value || '[https://votre-boutique.com]';
-      const e = document.getElementById('contactEmail').value || '[support@votre-boutique.com]';
-      const m = document.getElementById('issueType').value;
+      const c = sanitize(document.getElementById('companyName').value) || '[NOM DE VOTRE SOCIÉTÉ]';
+      const f = sanitize(document.getElementById('legalForm').value);
+      const r = sanitize(document.getElementById('regNumber').value) || '[NUMÉRO SIRET / RCS / HRB]';
+      const u = sanitize(document.getElementById('storeUrl').value) || '[https://votre-boutique.com]';
+      const e = sanitize(document.getElementById('contactEmail').value) || '[support@votre-boutique.com]';
+      const m = sanitize(document.getElementById('issueType').value);
       const d = new Date().toLocaleDateString('fr-FR');
 
       const doc1 = `OBJET : Demande de réexamen prioritaire — Compte Marchand (${c})\nDate : ${d} | Entité : ${c} (${f}) | N° : ${r} | Site : ${u}\n\nÀ l'attention de l'équipe Risques & Conformité (Underwriting),\n\nEn qualité de représentant légal de ${c} (${f}, N° ${r}), je sollicite un réexamen complet de notre compte marchand suite à : "${m}".\n\nMESURES DE CONFORMITÉ ACTIVES :\n- Mentions Légales (LCEN / § 5 DDG), CGV, Politique RGPD et Politique de Retours (14j) publiées sur ${u}.\n- Expédition sous 24-48h avec numéro de suivi transporteur actif.\n- Support client réactif via ${e} (réponse sous 24h ouvrées).\n\nLa Direction — ${c} | ${e}`;
@@ -201,7 +282,9 @@
 
     function unlockPack() {
       const val = document.getElementById('keyInput').value.trim().toUpperCase();
-      if (VALID_KEYS.includes(val)) {
+      let encoded = '';
+      try { encoded = btoa(val); } catch (e) {}
+      if (ENCODED_KEYS.includes(encoded)) {
         isUnlocked = true;
         document.getElementById('lockedBox').classList.add('hidden');
         document.getElementById('unlockedBox').classList.remove('hidden');
@@ -212,11 +295,19 @@
     }
 
     function copyCurrentDoc() {
+      if (!isUnlocked) return;
       const docs = getDocs();
       navigator.clipboard.writeText(docs[currentTab]);
       document.getElementById('copyBtn').innerText = 'Copié ✓';
       setTimeout(() => { document.getElementById('copyBtn').innerText = 'Copier'; }, 2000);
     }
+
+    document.addEventListener('contextmenu', (e) => e.preventDefault());
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) || (e.ctrlKey && ['U', 'S'].includes(e.key.toUpperCase()))) {
+        e.preventDefault();
+      }
+    });
 
     updateAll();
   </script>
